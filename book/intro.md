@@ -1,17 +1,17 @@
 (intro)=
-# Welkom bij het Portus Farelcollege
+# Welkom bij het Johan de Witt gymnasium
 
-Voor u ziet u een Jupyter Book met leerlingsmateriaal over Programmeren.
+Voor u ziet u een Jupyter Book met leerlingsmateriaal over Programmeren. Hierbij komen drie aan de orde:
+1. Programmeren van Lego Mindstorms met behulp van programmeerblokken Scratch
+2. Programmeren in Python
+3. Programmeren van een Arduino
 
- **Portus Farelcollege:**
+ **Johan de Witt gymnasium:**
  
- Kastanjelaan 50 (ingang via schoolplein),
- 2982 CM Ridderkerk
+ Oranjepark 11,
+ 3311 LP Dordrecht
  
- Postbus 163,
- 2980 AD Ridderkerk
+ Telefoon: 078-6482626
  
- Telefoon: 0180-411777
- 
- E-mail: fc-info@cvo-portus.nl
+ E-mail: info@jdw.nl
 
