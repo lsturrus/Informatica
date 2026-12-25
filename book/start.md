@@ -1,14 +1,13 @@
 (intro)=
-# Inleiding Jupyter Book over informatica
+# Inleiding Jupyter Book 
 
-Voor u ziet u een Jupyter Book met leerlingsmateriaal over informatica. Hierbij komt de basis van drie vormen van programmeren aan de orde:
-1. Programmeren van Lego Mindstorms met behulp van programmeerblokken Scratch
-2. Programmeren in Python
-3. Programmeren van een Arduino
+Een Jupyter Book bestaat uit een collectie pagina’s die opgemaakt zijn met simpele elementen (kopjes, hyperlinks, plaatjes) uit de opmaaktaal MarkDown, aangevuld met interactieve elementen. Met een eenvoudig commando worden die pagina’s omgezet tot een boek (HTML), dat op elke server gehost kan worden. Dit 'boek' is een voorbeeld van een Jupyter Book en is gemaakt met software van het Teachbooks Initiatief van de de TU Delft. Dit template 
 
- **Johan de Witt gymnasium:**
- 
- Oranjepark 11,
- 3311 LP Dordrecht
- Telefoon: 078-6482626
- E-mail: info@jdw.nl
+
+``` {figure} /figures/TUDelft_Logo.png
+---
+width: 15%
+height: 10%
+name: TUDelft_Logo
+---
+``` 
